@@ -1,5 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
+import { asset } from "@/app/lib/asset";
 
 const imagePath = "/archive/2024/instagram";
 
@@ -55,7 +56,7 @@ function Post({ src, alt, link }: { src: string; alt: string; link: string }) {
             </p>
             <Image
                 className="object-cover w-full h-full rounded-md"
-                src={src}
+                src={asset(src)}
                 loading="lazy"
                 alt={alt}
                 width={100}

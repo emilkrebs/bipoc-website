@@ -6,6 +6,7 @@ import RenderMarkdown from "../components/markdown";
 import { LocaleProps } from "./layout";
 import { locales } from "../lib/localisation";
 import LinkButton from "../components/link-button";
+import { asset } from "../lib/asset";
 
 // Generate static params for all locales
 export async function generateStaticParams() {
@@ -47,7 +48,7 @@ function LandingSection(
         <>
             <link
                 rel="preload"
-                href="/background.webp"
+                href={asset("/background.webp")}
                 as="image"
                 type="image/webp"
                 fetchPriority="high"
@@ -128,7 +129,7 @@ function LandingSection(
                                     className="flex items-center justify-center size-11 rounded-full bg-white/10 hover:bg-white/20 transition shadow-md focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-pink-400"
                                 >
                                     <Image
-                                        src="/icons/instagram.svg"
+                                        src={asset("/icons/instagram.svg")}
                                         alt=""
                                         aria-hidden="true"
                                         width={24}

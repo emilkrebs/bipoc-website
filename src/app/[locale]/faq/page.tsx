@@ -5,6 +5,7 @@ import Image from "next/image";
 import { LocaleProps } from "../layout";
 import { getTextData } from "@/app/lib/texts";
 import { locales } from "@/app/lib/localisation";
+import { asset } from "@/app/lib/asset";
 
 // Generate static params for all locales
 export async function generateStaticParams() {
@@ -165,7 +166,7 @@ function Statement(
                 <div className="flex-shrink-0 w-full overflow-hidden rounded-xl shadow-xl md:max-w-sm">
                     <Image
                         className="object-cover w-full h-full"
-                        src="/poster.png"
+                        src={asset("/poster.png")}
                         alt="BIPoC Climate Justice Conference Poster"
                         width={400}
                         height={500}

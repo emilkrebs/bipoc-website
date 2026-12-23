@@ -1,6 +1,7 @@
 import Link from "next/link";
 import Image from "next/image";
 import { Collective } from "../lib/types";
+import { asset } from "../lib/asset";
 
 // Collectives — displays a grid of partner collective logos.
 //
@@ -51,7 +52,7 @@ function CollectiveItem({ collective }: { collective: Collective }) {
         <>
             <Image
                 className={`object-cover size-max ${collective.rounded ? "rounded-full" : ""}`}
-                src={collective.src}
+                src={asset(collective.src)}
                 loading="lazy"
                 alt={collective.title}
                 width={100}

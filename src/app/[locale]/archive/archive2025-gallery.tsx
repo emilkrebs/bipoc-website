@@ -1,5 +1,6 @@
 import Image from "next/image";
 import { Archive2025Image } from "@/app/lib/archive2025Images";
+import { asset } from "@/app/lib/asset";
 
 interface Archive2025GalleryProps {
     images: Archive2025Image[];
@@ -37,7 +38,7 @@ export default function Archive2025Gallery({ images, title = "Conference 2025 Ph
                                 className="relative aspect-square overflow-hidden rounded-lg bg-gray-200"
                             >
                                 <Image
-                                    src={image.src}
+                                    src={asset(image.src)}
                                     alt={image.alt}
                                     fill
                                     sizes="(max-width: 768px) 50vw, (max-width: 1024px) 33vw, (max-width: 1280px) 25vw, 20vw"

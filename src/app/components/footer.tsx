@@ -5,6 +5,7 @@ import Image from "next/image";
 import { INSTAGRAM_URL } from "../lib/constants";
 import { usePathname } from "next/navigation";
 import { getLocale } from "../lib/localisation";
+import { asset } from "../lib/asset";
 
 // Footer — appears at the bottom of every page.
 //
@@ -111,7 +112,7 @@ function SocialMediaLinks() {
                         >
                             <Image
                                 className="filter-white transition-transform hover:-translate-y-0.5"
-                                src={profile.icon}
+                                src={asset(profile.icon)}
                                 alt=""
                                 aria-hidden="true"
                                 width={24}

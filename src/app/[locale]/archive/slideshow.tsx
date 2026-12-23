@@ -2,6 +2,7 @@
 
 import { useState, useEffect } from "react";
 import Image from "next/image";
+import { asset } from "@/app/lib/asset";
 
 // ImageSlideshow — displays photos from the 2024 conference archive.
 //
@@ -43,7 +44,7 @@ export default function ImageSlideshow() {
                     priority
                     fill
                     sizes="(max-width: 640px) 100vw, (max-width: 1024px) 75vw, 640px"
-                    src={`${imagesPath}/image_${current + 1}.webp`}
+                    src={asset(`${imagesPath}/image_${current + 1}.webp`)}
                     alt={`BIPoC Climate Justice Conference 2024 — photo ${current + 1} of ${totalImages}`}
                     className="object-contain w-full h-full rounded-xl"
                 />

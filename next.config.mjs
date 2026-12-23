@@ -1,9 +1,15 @@
 /** @type {import('next').NextConfig} */
+
+// Set NEXT_PUBLIC_BASE_PATH when the site is served from a sub-path
+// (e.g. GitHub Pages project sites: "/bipoc-website").
+// Leave empty when the site is served from the root of a domain.
+const basePath = process.env.NEXT_PUBLIC_BASE_PATH ?? "";
+
 const nextConfig = {
   reactStrictMode: true,
   output: "export",
   distDir: "out",
-  assetPrefix: "/",
+  basePath,
   trailingSlash: true,
   allowedDevOrigins: ["localhost:3000"],
   images: {
