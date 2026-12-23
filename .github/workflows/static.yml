@@ -30,6 +30,11 @@ jobs:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
     runs-on: ubuntu-latest
+    env:
+      # Served from a GitHub Pages project site → sub-path.
+      # Set both to "" / the new domain when the site moves to its own domain.
+      NEXT_PUBLIC_BASE_PATH: /bipoc-website
+      NEXT_PUBLIC_SITE_URL: https://emilkrebs.github.io/bipoc-website/
     steps:
       - name: Checkout
         uses: actions/checkout@v4

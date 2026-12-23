@@ -1,6 +1,7 @@
 import Link from "next/link";
 import Image from "next/image";
 import { Sponsor } from "../lib/types";
+import { asset } from "../lib/asset";
 
 // Sponsors — displays a grid of sponsor logos with links.
 //
@@ -44,7 +45,7 @@ export default function Sponsors({ title, sponsors = [] }: SponsorsProps) {
                         >
                             <Image
                                 className={`object-cover size-max ${sponsor.rounded ? "rounded-full" : ""}`}
-                                src={sponsor.src}
+                                src={asset(sponsor.src)}
                                 loading="lazy"
                                 alt={sponsor.title}
                                 width={100}
